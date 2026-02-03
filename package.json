@@ -1,0 +1,47 @@
+{
+  "name": "crowdfund-backend",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "migrate": "knex migrate:latest --knexfile knexfile.js",
+    "seed": "knex seed:run --knexfile knexfile.js",
+    "worker": "node src/worker.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.366.0",
+    "@aws-sdk/s3-request-presigner": "^3.366.0",
+    "@sendgrid/mail": "^7.7.0",
+    "@aws-sdk/client-ses": "^3.366.0",
+    "@sentry/node": "^7.80.0",
+    "axios": "^1.4.0",
+    "bcrypt": "^5.1.0",
+    "body-parser": "^1.20.2",
+    "bullmq": "^1.81.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "helmet": "^7.0.0",
+    "ioredis": "^5.3.2",
+    "joi": "^17.9.2",
+    "jsonwebtoken": "^9.0.0",
+    "knex": "^2.5.1",
+    "nodemailer": "^6.9.4",
+    "pg": "^8.11.0",
+    "stripe": "^12.18.0",
+    "uuid": "^9.0.0",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  },
+  "description": "",
+  "directories": {
+    "test": "tests"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
